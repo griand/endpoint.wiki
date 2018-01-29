@@ -1,0 +1,89 @@
+### What do we have?
+Initially we have API response for "[Feed](http://media6.yburlan.ru:8888/feed?from=10)" or "[LibrarySubCategory](http://media6.yburlan.ru:8888/librarySubCategoryArticles/1?from=10)" screen. Their structure is the same. I renamed "lenta" to the "feed" for better understanding.
+
+`[`\
+&ensp;&ensp;`{`\
+    &ensp;&ensp;&ensp;`"title": "Декабризм. Великая пустота сюжета. Часть 1",`\
+    &ensp;&ensp;&ensp;`"categoryTitle": "Системные заметки",`\
+    &ensp;&ensp;&ensp;`"subCategoryTitle": "Исторические заметки",`\
+    &ensp;&ensp;&ensp;`"date": "28 Ноября 2011",`\
+    &ensp;&ensp;&ensp;`"pictureUrl": "sites/default/files/dekabristy-1-preview-small.jpg",`\
+    &ensp;&ensp;&ensp;`"url": "https://www.yburlan.ru/biblioteka/dekabrizm-velikaja-pustota-sjuzheta-chast-i",`\
+    &ensp;&ensp;&ensp;`"node": 7114`\
+  &ensp;&ensp;`},`\
+  &ensp;&ensp;`{`\
+    &ensp;&ensp;&ensp;`...`\
+  &ensp;&ensp;`}`\
+`]`
+
+This data used for drawing "Feed" or "LibrarySubCategory" screens.
+
+![Feed screen](https://github.com/griand/endpoint/blob/master/feed_.png)
+
+### How to drawing article screen?
+Next, using value of "url" field from API we should parsing html code for extracting article content. For parsing html code from yburlan.ru site I use [https://jsoup.org/](https://jsoup.org/) library. I get full DOM tree as result of parsing. I recommend you using the same tool, for example [Parsing tools](https://stackoverflow.com/questions/31080818/what-is-the-best-practice-to-parse-html-in-swift/31081271).
+
+The content of the article we need is in the div with `id="node-XXX"`, where XXX is the value of "node" field from API response.
+
+Historically it so happened that we have two types of articles on the site - old and new. The difference is content of old articles has been wrapped by `<div class="content-holder">...</div>`. See examples below.
+
+***
+
+> This is **old** type of article [https://www.yburlan.ru/biblioteka/chto-takoe-ljubov](https://www.yburlan.ru/biblioteka/chto-takoe-ljubov)
+
+`<html>`\
+`...`\
+&ensp;&ensp;`<div id="node-279" class="node node-full content-block">`\
+&ensp;&ensp;&ensp;&ensp;`<div class="content-holder">`\
+&ensp;&ensp;&ensp;&ensp; content we need\
+&ensp;&ensp;&ensp;&ensp;`</div>`\
+&ensp;&ensp;`</div>`\
+`...`\
+`</html>`
+
+
+> This is **new** type of article [https://www.yburlan.ru/biblioteka/zvukovoi-vektor](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+
+`<html>`\
+`...`\
+&ensp;&ensp;`<div id="node-12" class="node node-full content-block">`\
+&ensp;&ensp;&ensp;&ensp; content we need\
+&ensp;&ensp;`</div>`\
+`...`\
+`</html>`
+
+
+In this way, for getting root element I use next code:
+
+`Element rootElement;`\
+`Elements contentHolderElements = document.getElementsByClass("content-holder");`\
+`if (null == contentHolderElements || contentHolderElements.isEmpty()) {`\
+&ensp;&ensp;&ensp;&ensp;`rootElement = document.getElementById("node-" + node);`\
+`} else {`\
+&ensp;&ensp;&ensp;&ensp;`rootElement = contentHolderElements.get(0);`\
+`}`
+
+Next we should move on the DOM tree of the `rootElement` and create corresponding UI element depending on the tag names or class name.
+
+Tags and class name we should handling:
+* Class `info-line`
+* Tag `ul`
+* Tag `table`
+* Tag `p`
+* Tag `h2` or class `typeh2`
+* Class `quote` for creating quoted text with red lines
+* Class `picture` or `rtecenter` or `rtejustify`
+
+> Tag `div` with class name `info-line` is present in every article and contains data about **comments** and **views** count. Example below.
+
+`...`\
+`<span class="info-line">`\
+&ensp;&ensp;&ensp;&ensp;`<span class="comment">283</span>`\
+&ensp;&ensp;&ensp;&ensp;`<span style="cursor:pointer;" class="review" title="Просмотров:759220">759220</span>`\
+&ensp;&ensp;&ensp;&ensp;`<span class="date">28 Ноября 2011 в 01:55</span>`\
+`</span>`\
+`...`
+
+![Article header](https://github.com/griand/endpoint/blob/master/article_header.png)
+
+Full java code of drawing article you can see in the ArticleFragment.java file.
