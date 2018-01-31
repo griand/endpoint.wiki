@@ -76,6 +76,10 @@ Tags and class name we should handling:
 * Class [`note-articles`](https://github.com/griand/endpoint/wiki/Article-parser#class-note-articles-original-article) - for creating UI element with article author info
 * Class [`iframe`](https://github.com/griand/endpoint/wiki/Article-parser#class-iframe-original-article) - for creating video player UI element
 
+Full java code of drawing article you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
+
+### Read more UI element
+
 ### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
 
 > Tag `div` with class name `info-line` is present in every article and contains data about **comments** and **views** count. Example below.
@@ -91,31 +95,28 @@ Tags and class name we should handling:
 ![Article header](https://github.com/griand/endpoint/blob/master/article_header.png)
 
 ### Tag `ul`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/marked_list.png)
+![ul](https://github.com/griand/endpoint/blob/master/marked_list.png)
 
 ### Tag `table`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/table.png)
+![table](https://github.com/griand/endpoint/blob/master/table.png)
 
 ### Tag `p`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/paragraph.png)
+![p](https://github.com/griand/endpoint/blob/master/paragraph.png)
 
 ### Tag `h2` or class `typeh2`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/marked_list.png)
+![typeh2](https://github.com/griand/endpoint/blob/master/marked_list.png)
 
 ### Class `quote`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/qoute.png)
+![quote](https://github.com/griand/endpoint/blob/master/qoute.png)
 
 ### Class `picture`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/picture.png)
+![picture](https://github.com/griand/endpoint/blob/master/picture.png)
 
 ### Class `note-articles`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/note-articles.png)
+![note-articles](https://github.com/griand/endpoint/blob/master/note-articles.png)
 
-### Class `iframe`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
-![Marked list](https://github.com/griand/endpoint/blob/master/iframe.png)
+### Class `iframe`. [Original article](https://www.yburlan.ru/biblioteka/obuchenie-detej-so-zvukovym-vektorom-shkolnaja-programma-protiv-junyh-geniev)
+![iframe](https://github.com/griand/endpoint/blob/master/iframe.png)
 
-
-
-
-
-Full java code of drawing article with comments you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
+### Read more UI element
+![Read more](https://github.com/griand/endpoint/blob/master/read_more.png)
