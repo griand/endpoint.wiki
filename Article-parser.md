@@ -86,4 +86,4 @@ Tags and class name we should handling:
 
 ![Article header](https://github.com/griand/endpoint/blob/master/article_header.png)
 
-Full java code of drawing article you can see in the ArticleFragment.java file.
+Full java code of drawing article with comments you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
