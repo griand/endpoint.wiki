@@ -66,8 +66,8 @@ In this way, for getting root element I use next code:
 Next we should move on the DOM tree of the `rootElement` and create corresponding UI element depending on the tag names or class name.
 
 Tags and class name we should handling:
-* Class `info-line`
-* Tag `ul` - for creating paragraph or marked list UI element
+* Class [`info-line`](https://github.com/griand/endpoint/wiki/Article-parser#info-line-class)
+* Tag [`ul`] - for creating paragraph or marked list UI element
 * Tag `table` - for creating key-value list
 * Tag `p` - for creating paragraph UI element
 * Tag `h2` or class `typeh2` - for creating paragraph title UI element
@@ -76,7 +76,7 @@ Tags and class name we should handling:
 * Class `note-articles` - for creating UI element with article author info
 * Class `iframe` - for creating video player UI element
 
-### info-line class
+### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
 
 > Tag `div` with class name `info-line` is present in every article and contains data about **comments** and **views** count. Example below.
 
@@ -90,7 +90,32 @@ Tags and class name we should handling:
 
 ![Article header](https://github.com/griand/endpoint/blob/master/article_header.png)
 
-### Tag 'ul'
+### Tag `ul`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
 ![Marked list](https://github.com/griand/endpoint/blob/master/marked_list.png)
+
+### Tag `table`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/table.png)
+
+### Tag `p`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/paragraph.png)
+
+### Tag `h2` or class `typeh2`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/marked_list.png)
+
+### Class `quote`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/qoute.png)
+
+### Class `picture`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/picture.png)
+
+### Class `note-articles`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/note-articles.png)
+
+### Class `iframe`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+![Marked list](https://github.com/griand/endpoint/blob/master/iframe.png)
+
+
+
+
 
 Full java code of drawing article with comments you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
