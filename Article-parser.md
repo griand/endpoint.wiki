@@ -67,12 +67,16 @@ Next we should move on the DOM tree of the `rootElement` and create correspondin
 
 Tags and class name we should handling:
 * Class `info-line`
-* Tag `ul`
-* Tag `table`
-* Tag `p`
-* Tag `h2` or class `typeh2`
+* Tag `ul` - for creating paragraph or marked list UI element
+* Tag `table` - for creating key-value list
+* Tag `p` - for creating paragraph UI element
+* Tag `h2` or class `typeh2` - for creating paragraph title UI element
 * Class `quote` for creating quoted text with red lines
-* Class `picture` or `rtecenter` or `rtejustify`
+* Class `picture` or `rtecenter` or `rtejustify` - for creating article picture
+* Class `note-articles` - for creating UI element with article author info
+* Class `iframe` - for creating video player UI element
+
+### info-line class
 
 > Tag `div` with class name `info-line` is present in every article and contains data about **comments** and **views** count. Example below.
 
@@ -85,5 +89,8 @@ Tags and class name we should handling:
 `...`
 
 ![Article header](https://github.com/griand/endpoint/blob/master/article_header.png)
+
+### Tag 'ul'
+![Marked list](https://github.com/griand/endpoint/blob/master/marked_list.png)
 
 Full java code of drawing article with comments you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
