@@ -113,6 +113,8 @@ You can [download](https://github.com/griand/endpoint/blob/master/drawable.zip) 
 ![ul](https://github.com/griand/endpoint/blob/master/marked_list.png)
 
 ### Tag `table`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+You can asked me - what about table with more than 2 columns? Yet I have not seen such tables in our library.
+
 ![table](https://github.com/griand/endpoint/blob/master/table.png)
 
 ### Tag `p`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
