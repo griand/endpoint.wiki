@@ -66,15 +66,15 @@ In this way, for getting root element I use next code:
 Next we should move on the DOM tree of the `rootElement` and create corresponding UI element depending on the tag names or class name.
 
 Tags and class name we should handling:
-* Class [`info-line`](https://github.com/griand/endpoint/wiki/Article-parser#info-line-class)
-* Tag [`ul`] - for creating paragraph or marked list UI element
-* Tag `table` - for creating key-value list
-* Tag `p` - for creating paragraph UI element
-* Tag `h2` or class `typeh2` - for creating paragraph title UI element
-* Class `quote` for creating quoted text with red lines
-* Class `picture` or `rtecenter` or `rtejustify` - for creating article picture
-* Class `note-articles` - for creating UI element with article author info
-* Class `iframe` - for creating video player UI element
+* Class [`info-line`](https://github.com/griand/endpoint/wiki/Article-parser#info-line-class-original-article)
+* Tag [`ul`](https://github.com/griand/endpoint/wiki/Article-parser#tag-ul-original-article) - for creating paragraph or marked list UI element
+* Tag [`table`](https://github.com/griand/endpoint/wiki/Article-parser#tag-table-original-article) - for creating key-value list
+* Tag [`p`](https://github.com/griand/endpoint/wiki/Article-parser#tag-p-original-article) - for creating paragraph UI element
+* Tag [`h2`](https://github.com/griand/endpoint/wiki/Article-parser#tag-h2-or-class-typeh2-original-article) or class `typeh2` - for creating paragraph title UI element
+* Class [`quote`](https://github.com/griand/endpoint/wiki/Article-parser#class-quote-original-article) for creating quoted text with red lines
+* Class [`picture`](https://github.com/griand/endpoint/wiki/Article-parser#class-picture-original-article) or `rtecenter` or `rtejustify` - for creating article picture
+* Class [`note-articles`](https://github.com/griand/endpoint/wiki/Article-parser#class-note-articles-original-article) - for creating UI element with article author info
+* Class [`iframe`](https://github.com/griand/endpoint/wiki/Article-parser#class-iframe-original-article) - for creating video player UI element
 
 ### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
 
