@@ -16,6 +16,8 @@ Initially we have API response for "[Feed](http://media6.yburlan.ru:8888/feed?fr
   &ensp;&ensp;`}`\
 `]`
 
+`pictureUrl` - full picture url will be `https://www.yburlan.ru/` + `pictureUrl`
+
 This data used for drawing "Feed" or "LibrarySubCategory" screens.
 
 ![Feed screen](https://github.com/griand/endpoint/blob/master/feed_.png)
@@ -86,8 +88,11 @@ In the end of each article we should place 'Read more' article list. Because htm
 
 In the response we will get JSON with data for 3 articles. Structure of this JSON is the same as JSON for `/feed` request. By clicking on 'read more item' we should open new article screen.
 
-### [`Article view settings`]()
-We should give to user possibility to select font size and corresponding paragraph indentation. In ArticleFragment.java you can see 3 predefined profiles in `articleTextViewProfiles` variable which used for article drawing.
+### [`Article view settings`](https://github.com/griand/endpoint/wiki/Article-parser#article-view-settings-1)
+We should give to user possibility to select font size and corresponding UI elements indentation. In ArticleFragment.java you can see 3 predefined profiles in `articleTextViewProfiles` variable which used for article drawing.
+
+### Graphic resources
+You can [download](https://github.com/griand/endpoint/blob/master/drawable.zip) graphic resources which used in android application.
 
 ***
 ### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
@@ -123,6 +128,8 @@ We should give to user possibility to select font size and corresponding paragra
 ![picture](https://github.com/griand/endpoint/blob/master/picture.png)
 
 ### Class `note-articles`. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor)
+We should place standard text in the footer of each article before information about author - "`Статья написана по материалам тренинга Системно-векторной психологии`". It means "`The article is written on the basis of the System-Vector Psychology training`".
+
 ![note-articles](https://github.com/griand/endpoint/blob/master/note-articles.png)
 
 ### Class `iframe`. [Original article](https://www.yburlan.ru/biblioteka/obuchenie-detej-so-zvukovym-vektorom-shkolnaja-programma-protiv-junyh-geniev)
