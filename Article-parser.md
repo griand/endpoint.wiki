@@ -84,7 +84,10 @@ In the end of each article we should place 'Read more' article list. Because htm
 
 {node} - it is `node` id of the current article.
 
-In the response we will get JSON with data for 3 articles. Structure of this JSON is the same as JSON for `/feed` request.
+In the response we will get JSON with data for 3 articles. Structure of this JSON is the same as JSON for `/feed` request. By clicking on 'read more item' we should open new article screen.
+
+### [`Article view settings`]()
+We should give to user possibility to select font size and corresponding paragraph indentation. In ArticleFragment.java you can see 3 predefined profiles in `articleTextViewProfiles` variable which used for article drawing.
 
 ***
 ### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
@@ -127,3 +130,6 @@ In the response we will get JSON with data for 3 articles. Structure of this JSO
 
 ### Read more UI element
 ![Read more](https://github.com/griand/endpoint/blob/master/read_more.png)
+
+### Article view settings
+![Read more](https://github.com/griand/endpoint/blob/master/profile_selector.png)
