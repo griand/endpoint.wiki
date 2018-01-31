@@ -78,7 +78,7 @@ Tags and class name we should handling:
 
 Full java code of drawing article you can see in the [ArticleFragment.java](https://gist.github.com/griand/6f5726499d986c9fa645b618778448b9) file.
 
-### Read more UI element
+### [`Read more`](https://github.com/griand/endpoint/wiki/Article-parser#read-more-ui-element-1) UI element
 
 ### info-line class. [Original article](https://www.yburlan.ru/biblioteka/zvukovoi-vektor) 
 
